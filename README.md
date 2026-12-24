@@ -1,0 +1,1 @@
+# ttak-gongsu-privacy
